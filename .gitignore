@@ -1,0 +1,10 @@
+# SQLite database and runtime logs (created automatically on first run)
+database/*.sqlite
+database/*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
